@@ -1,6 +1,6 @@
 # Hi there, I'm Ramya Yadavalli 👋
 
-🎓 **Final-year Computer Science Engineering Student** at Pragati Engineering College (Graduating 2026)  
+🎓 **A Computer Science Engineering Student** at Pragati Engineering College (Graduated 2026)  
 📍 Rajahmundry, Andhra Pradesh, India  
 📧 yadavalliramya41@gmail.com  
 
@@ -8,9 +8,9 @@
 
 ## 🚀 About Me
 - 🌟 ServiceNow Certified System Administrator (CSA) & Application Developer (CAD)  
-- 📊 Strong in Python, Java, SQL, HTML, CSS, Power BI, Data Analytics, and Machine Learning  
+- 📊 Strong in Python, Java, SQL, HTML, CSS, Power BI, Data Analytics, and Machine Learning, GEN AI  
 - 💼 Internship experience with **Eduskills Academy (Web Full Stack Developer Intern)** and **ServiceNow & SmartInternz (System Administrator Intern)**  
-- 📈 CGPA: **8.73/10**  
+- 📈 CGPA: **8.79/10**  
 
 ---
 
